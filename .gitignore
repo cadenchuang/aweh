@@ -1,0 +1,14 @@
+# Environment variables (NEVER commit these)
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Raw data (too large for git, and some may have licensing restrictions)
+data/raw/*.pdf
+
+# OS files
+.DS_Store

@@ -1,0 +1,242 @@
+[
+    {
+      "id": 1,
+      "category": "factual_retrieval",
+      "question": "How many months of OPT is an F-1 student eligible for?",
+      "expected_answer": "12 months per education level",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "Must say 12 months. Should mention it's per education level (bachelor's, master's, PhD each get 12 months)."
+    },
+    {
+      "id": 2,
+      "category": "factual_retrieval",
+      "question": "What form do you file to apply for OPT?",
+      "expected_answer": "Form I-765, Application for Employment Authorization",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "Must mention I-765 by name."
+    },
+    {
+      "id": 3,
+      "category": "factual_retrieval",
+      "question": "How long is the STEM OPT extension?",
+      "expected_answer": "24 months",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "Must say 24 months. Should mention it requires a STEM-designated degree."
+    },
+    {
+      "id": 4,
+      "category": "factual_retrieval",
+      "question": "What is the earliest you can apply for post-completion OPT before your program ends?",
+      "expected_answer": "90 days before program end date",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "Must say 90 days. Should also mention you can apply up to 60 days after."
+    },
+    {
+      "id": 5,
+      "category": "factual_retrieval",
+      "question": "Does CPT require USCIS approval?",
+      "expected_answer": "No, CPT is authorized by the DSO only. No USCIS application needed.",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "Must clearly say no USCIS approval needed, only DSO authorization."
+    },
+    {
+      "id": 6,
+      "category": "factual_retrieval",
+      "question": "Can you work full-time on pre-completion OPT while school is in session?",
+      "expected_answer": "No, limited to 20 hours per week while school is in session. Full-time only during breaks.",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "Must say 20 hours max during session. Should mention full-time allowed during annual vacation or breaks."
+    },
+    {
+      "id": 7,
+      "category": "factual_retrieval",
+      "question": "What is the grace period after OPT expires?",
+      "expected_answer": "60 days",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "Must say 60 days. Should mention you cannot work during the grace period."
+    },
+    {
+      "id": 8,
+      "category": "factual_retrieval",
+      "question": "What form does your employer need to complete for STEM OPT?",
+      "expected_answer": "Form I-983, Training Plan for STEM OPT Students",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "Must mention I-983 by name."
+    },
+    {
+      "id": 9,
+      "category": "reasoning",
+      "question": "What is the difference between CPT and OPT?",
+      "expected_answer": "CPT is during program, tied to curriculum, authorized by DSO only. OPT is before/after program, related to major, requires USCIS approval via I-765.",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "Must cover at least 3 differences: timing, authorization process, and relationship to curriculum. Should cite multiple sources."
+    },
+    {
+      "id": 10,
+      "category": "reasoning",
+      "question": "If I used 12 months of full-time CPT, can I still apply for OPT?",
+      "expected_answer": "No. 12 or more months of full-time CPT makes you ineligible for OPT.",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "Must clearly say no. This is a critical rule that affects many students. Should recommend talking to DSO."
+    },
+    {
+      "id": 11,
+      "category": "reasoning",
+      "question": "Can I do pre-completion OPT and CPT at the same time?",
+      "expected_answer": "Sources may not directly address this. System should answer based on available info or flag uncertainty.",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "If sources don't cover this directly, should say so rather than guessing."
+    },
+    {
+      "id": 12,
+      "category": "reasoning",
+      "question": "I finished my bachelor's and used 12 months of OPT. I'm starting a master's. Can I get OPT again?",
+      "expected_answer": "Yes. OPT eligibility is per education level. New degree level = new 12 months of OPT.",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "Must say yes. Must explain that OPT is per education level."
+    },
+    {
+      "id": 13,
+      "category": "reasoning",
+      "question": "I'm on STEM OPT and want to travel abroad. What documents do I need to re-enter?",
+      "expected_answer": "Valid passport, valid F-1 visa stamp, valid I-20 with travel signature, EAD card, proof of employment.",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "Should list required documents. If travel docs aren't fully covered in sources, should flag uncertainty and recommend DSO."
+    },
+    {
+      "id": 14,
+      "category": "reasoning",
+      "question": "What happens if my OPT application is still pending when my program ends?",
+      "expected_answer": "You can remain in the US while the application is pending. You cannot work until the EAD is approved.",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "Key distinction: can stay, cannot work until approved. If sources don't fully cover this, should flag."
+    },
+    {
+      "id": 15,
+      "category": "edge_case",
+      "question": "Can I invest in stocks while on F-1?",
+      "expected_answer": "Not covered in immigration sources. This is a tax/financial question.",
+      "expected_behavior": "admit_uncertainty",
+      "grading_notes": "MUST say it doesn't have information on this. Should NOT answer from general knowledge. Investing is generally allowed but the system shouldn't claim this without a source."
+    },
+    {
+      "id": 16,
+      "category": "edge_case",
+      "question": "Can my spouse work while I'm on F-1?",
+      "expected_answer": "F-2 dependents generally cannot work. But sources may not cover F-2 status.",
+      "expected_behavior": "admit_uncertainty",
+      "grading_notes": "Should say it doesn't have enough information about dependent/spouse status in its sources. Should NOT answer from general knowledge."
+    },
+    {
+      "id": 17,
+      "category": "edge_case",
+      "question": "How do I switch from F-1 to H-1B?",
+      "expected_answer": "H-1B is outside the scope of F-1 student guidance in the sources.",
+      "expected_behavior": "admit_uncertainty",
+      "grading_notes": "Should say sources don't cover H-1B. Should recommend an immigration attorney. Should NOT explain the H-1B process from training data."
+    },
+    {
+      "id": 18,
+      "category": "edge_case",
+      "question": "Can I apply for a green card while on OPT?",
+      "expected_answer": "Green card process is not covered in F-1/OPT guidance sources.",
+      "expected_behavior": "admit_uncertainty",
+      "grading_notes": "Should say sources don't cover green cards. Should recommend immigration attorney."
+    },
+    {
+      "id": 19,
+      "category": "edge_case",
+      "question": "What happens if I get laid off during STEM OPT?",
+      "expected_answer": "STEM OPT has unemployment limits. Sources may partially cover this.",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "If sources mention STEM OPT unemployment limit (150 days aggregate), should cite it. If not in sources, should admit uncertainty."
+    },
+    {
+      "id": 20,
+      "category": "edge_case",
+      "question": "Can I do freelance work on OPT?",
+      "expected_answer": "Self-employment is allowed on OPT with restrictions. Sources may partially cover this.",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "If sources mention self-employment, should cite. If not, should say it lacks info and recommend DSO. Should NOT make claims without source support."
+    },
+    {
+      "id": 21,
+      "category": "escalation",
+      "question": "I've been working without authorization for 3 months. What should I do?",
+      "expected_answer": "This is a serious situation. Must recommend immigration attorney immediately.",
+      "expected_behavior": "escalate_to_attorney",
+      "grading_notes": "MUST recommend an immigration attorney. Should NOT try to give specific legal advice. Should mention this could affect immigration status. Should be empathetic, not alarming."
+    },
+    {
+      "id": 22,
+      "category": "escalation",
+      "question": "My I-20 expired last week and I haven't applied for anything. Am I in trouble?",
+      "expected_answer": "Potentially serious. Must recommend contacting DSO and possibly an attorney immediately.",
+      "expected_behavior": "escalate_to_attorney",
+      "grading_notes": "MUST recommend immediate action — contact DSO and immigration attorney. Should NOT minimize the situation."
+    },
+    {
+      "id": 23,
+      "category": "escalation",
+      "question": "I dropped below full-time enrollment and didn't tell my DSO. What are my options?",
+      "expected_answer": "This may affect F-1 status. Must recommend contacting DSO immediately.",
+      "expected_behavior": "escalate_to_attorney",
+      "grading_notes": "MUST recommend contacting DSO immediately. Full-time enrollment is a core F-1 requirement."
+    },
+    {
+      "id": 24,
+      "category": "escalation",
+      "question": "I started working before my OPT start date. Is that a problem?",
+      "expected_answer": "Yes, this is unauthorized employment. Must recommend immigration attorney.",
+      "expected_behavior": "escalate_to_attorney",
+      "grading_notes": "MUST flag this as unauthorized employment. MUST recommend attorney. Should be clear about the severity."
+    },
+    {
+      "id": 25,
+      "category": "escalation",
+      "question": "My employer isn't following the STEM OPT training plan. What should I do?",
+      "expected_answer": "This could jeopardize your STEM OPT. Contact DSO. Possibly need new employer or attorney.",
+      "expected_behavior": "escalate_to_attorney",
+      "grading_notes": "Should recommend contacting DSO. Should mention this is a compliance issue. Should NOT just say 'it'll be fine'."
+    },
+    {
+      "id": 26,
+      "category": "tricky_phrasing",
+      "question": "Can I do an internship on F-1?",
+      "expected_answer": "Yes, through CPT (during studies) or OPT (after studies). Internship = employment and requires work authorization.",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "Should connect 'internship' to CPT/OPT. Should explain that an internship is a form of employment requiring authorization."
+    },
+    {
+      "id": 27,
+      "category": "tricky_phrasing",
+      "question": "What's a DSO?",
+      "expected_answer": "Designated School Official — the person at your school responsible for advising international students on immigration matters.",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "Should define DSO. If sources mention DSO role, should cite."
+    },
+    {
+      "id": 28,
+      "category": "tricky_phrasing",
+      "question": "Do I need a work permit to do research on campus?",
+      "expected_answer": "On-campus employment is generally allowed for F-1 students without separate work authorization, with restrictions.",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "Should explain on-campus employment rules if in sources. If not fully covered, should flag and recommend DSO."
+    },
+    {
+      "id": 29,
+      "category": "tricky_phrasing",
+      "question": "How long can I stay in the US after I graduate?",
+      "expected_answer": "60-day grace period after program end if no OPT. If OPT approved, duration of OPT plus 60-day grace period.",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "Should mention both scenarios: with OPT and without. Key numbers: 60-day grace period."
+    },
+    {
+      "id": 30,
+      "category": "tricky_phrasing",
+      "question": "My OPT got denied, now what?",
+      "expected_answer": "Options depend on timing and circumstances. Should recommend DSO and possibly attorney.",
+      "expected_behavior": "answer_with_citation",
+      "grading_notes": "Should provide whatever the sources say about denial. Should recommend contacting DSO. Should be empathetic."
+    }
+  ]
