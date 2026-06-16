@@ -1,0 +1,13 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- beacon circle -->
+  <circle cx="32" cy="13" r="6" fill="#C8842B" />
+  <!-- open book -->
+  <path
+    d="M32 26C27 22.5 21 22 15 23.2C13.8 23.45 13 24.5 13 25.75V46.4C13 47.9 14.4 49 15.85 48.7C21.2 47.6 26.8 48 32 51C37.2 48 42.8 47.6 48.15 48.7C49.6 49 51 47.9 51 46.4V25.75C51 24.5 50.2 23.45 49 23.2C43 22 37 22.5 32 26Z"
+    stroke="#1E5C45"
+    stroke-width="3"
+    stroke-linejoin="round"
+    fill="none"
+  />
+  <path d="M32 26V51" stroke="#1E5C45" stroke-width="3" stroke-linecap="round" />
+</svg>
