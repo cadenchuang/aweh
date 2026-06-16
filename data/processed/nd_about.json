@@ -1,0 +1,19 @@
+{
+  "url": "https://issa.nd.edu/about/",
+  "source_name": "Notre Dame ISSA - About",
+  "document_type": "nd_office_info",
+  "scraped_at": "2026-06-16 11:29:49",
+  "num_sections": 2,
+  "sections": [
+    {
+      "heading": "About",
+      "text": "In 1850, Notre Dame’s first international student arrived on campus, and since then nearly 40,000 have followed. The value international students and scholars bring to Notre Dame's campus is immeasurable, but we know that leaving your home to study afar is not without complications. We at International Student and Scholar Affairs (ISSA), along with our colleagues at Notre Dame Global, are here to help alleviate and navigate those challenges. Whether you require assistance with visa paperwork, or have questions about housing, or want to meet other students with similar backgrounds, we are here to serve you.",
+      "level": 1
+    },
+    {
+      "heading": "The global family",
+      "text": "The international students who have enriched Notre Dame's campus since its founding have voyaged from around the world. Here's where they have called home:",
+      "level": 4
+    }
+  ]
+}
