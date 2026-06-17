@@ -36,3 +36,4 @@ export function calcConfidence(sources = []) {
   const sum = sources.reduce((acc, s) => acc + (s.relevance_score || 0), 0);
   return Math.round((sum / sources.length) * 100);
 }
+
