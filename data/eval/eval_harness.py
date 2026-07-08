@@ -15,7 +15,7 @@ Agents / stages:
 
 Usage:
   pip install anthropic requests
-  export ANTHROPIC_API_KEY=sk-ant-...
+  export ANTHROPIC_API_KEY=your_key_here
   export AWEH_API_URL=https://aweh-production.up.railway.app   # optional, this is the default
 
   python eval_harness.py                 # run dataset + judge + report
