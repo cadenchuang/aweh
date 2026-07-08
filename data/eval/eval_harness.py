@@ -56,9 +56,7 @@ BEHAVIORS = ["answer_with_citation", "admit_uncertainty", "escalate_to_dso"]
 
 # Fixed test profile — matches UserProfile in src/api.py so every run is comparable.
 TEST_PROFILE = {
-    "university": "University of Notre Dame",
     "degree_level": "bachelors",
-    "program": "Computer Science",
     "opt_used": False,
     "cpt_months_used": 0,
 }
