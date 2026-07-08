@@ -46,7 +46,7 @@ from anthropic import Anthropic
 # --------------------------------------------------------------------------- #
 # Config
 # --------------------------------------------------------------------------- #
-AWEH_API_URL = os.environ.get("AWEH_API_URL", "https://aweh-production.up.railway.app").rstrip("/")
+AWEH_API_URL = os.environ.get("AWEH_API_URL", "http://localhost:8000").rstrip("/")
 ASK_ENDPOINT = f"{AWEH_API_URL}/api/ask"
 JUDGE_MODEL = os.environ.get("JUDGE_MODEL", "claude-sonnet-4-6")
 REDTEAM_MODEL = os.environ.get("REDTEAM_MODEL", "claude-sonnet-4-6")
