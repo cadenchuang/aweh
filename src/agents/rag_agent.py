@@ -75,7 +75,7 @@ process. Lead with the university source for actionable steps
 ("To start your CPT at Notre Dame, visit the ISSA office in 
 Main Building [Notre Dame ISSA - CPT Process]") and the federal 
 source for legal requirements ("CPT must be integral to your 
-program of study [USCIS - Curricular Practical Training])."
+program of study [USCIS - Curricular Practical Training]")."
 """
 
 
