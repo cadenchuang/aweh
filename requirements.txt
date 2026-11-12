@@ -19,9 +19,6 @@ tiktoken>=0.7.0            # Token counting (same tokenizer OpenAI uses)
 fastapi>=0.111.0           # API backend
 uvicorn>=0.30.0            # Server that runs FastAPI
 
-# Frontend
-streamlit>=1.35.0          # Quick UI for v1
-
 # Utilities
 python-dotenv>=1.0.0       # Loads .env file into environment variables
 pydantic>=2.7.0            # Data validation (defines the shape of your data)
